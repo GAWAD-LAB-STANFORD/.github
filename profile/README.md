@@ -12,7 +12,7 @@ We invent single-cell and cell-free genomics methods, then use them to understan
 
 [![Website](https://img.shields.io/badge/Website-gawadlab.org-8C1515?style=for-the-badge)](https://gawadlab.org)
 [![Stanford Profile](https://img.shields.io/badge/Stanford-Charles_Gawad-2F5D70?style=for-the-badge)](https://profiles.stanford.edu/charles-gawad)
-[![Contact](https://img.shields.io/badge/Contact-cgawad%40stanford.edu-F6A30C?style=for-the-badge)](mailto:cgawad@stanford.edu)
+[![Contact](https://img.shields.io/badge/Contact-Email-8C1515?style=for-the-badge)](mailto:cgawad@stanford.edu)
 
 </div>
 
